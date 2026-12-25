@@ -2,7 +2,7 @@
 
 TV 방송 BGM 리허설용 듀얼 오디오 플레이어입니다. A·B 덱에서 각자 재생 목록과 출력 장치를 선택하고 MP3와 WAV를 동시에 재생할 수 있습니다.
 
-**[Windows 10·11 x64용 v0.7 다운로드](https://github.com/qudwnd1368/AUDIO-PLAYER/releases/download/v0.7/SPOTV_PLAYER_07_Win64.zip)** · [설치 및 사용 설명서](docs/windows.txt) · [릴리스 목록](https://github.com/qudwnd1368/AUDIO-PLAYER/releases)
+**[Windows 10·11 x64용 v0.7 다운로드](https://github.com/qudwnd1368/AUDIO-PLAYER/raw/refs/heads/main/downloads/SPOTV_PLAYER_07_Win64.zip)** · [설치 및 사용 설명서](docs/windows.txt) · [다운로드 폴더](downloads)
 
 ## 새 PC에서 시작하기
 
@@ -11,7 +11,7 @@ TV 방송 BGM 리허설용 듀얼 오디오 플레이어입니다. A·B 덱에�
 3. `run.bat`을 실행합니다. 다음부터는 이 파일만 실행하면 됩니다.
 4. 방송 송출 경로를 분리하고 음량을 낮춘 뒤 각 덱의 출력을 선택합니다. `test_audio` 폴더의 WAV와 MP3를 각 덱에 끌어 놓고 소리를 확인합니다.
 
-Windows용 ZIP에는 앱 전용 Python 3.12가 들어 있어 PC의 Python 3.15를 지울 필요가 없습니다. GitHub의 **Code → Download ZIP**은 개발용 소스만 받습니다.
+Windows용 ZIP에는 앱 전용 Python 3.12가 들어 있어 PC의 Python 3.15를 지울 필요가 없습니다. GitHub의 **Code → Download ZIP**으로 저장소 전체를 받았다면 그 안의 `downloads` 폴더에서 Windows ZIP을 한 번 더 풀어 주세요.
 
 ![플레이어에서 두 덱에 테스트 음원을 불러온 화면](docs/player.png)
 

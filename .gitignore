@@ -12,3 +12,4 @@ runtime/
 *.wav
 !test_audio/A_440Hz.wav
 !test_audio/B_880Hz.mp3
+!downloads/SPOTV_PLAYER_07_Win64.zip
