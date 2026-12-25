@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+*.log
+*.zip
+runtime/
+*.m3u
+*.m3u8
+*.mp3
+*.wav
+!test_audio/A_440Hz.wav
+!test_audio/B_880Hz.mp3
